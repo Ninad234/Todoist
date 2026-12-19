@@ -4,11 +4,6 @@
 A brief description of what this project does and who it's for
 
 
-# Project Title
-
-A brief description of what this project does and who it's for
-
-
 # ✅ Personal To-Do Web Application
 
 **A secure, multi-user task management platform built on the MERN Stack with strict per-user data isolation.**
